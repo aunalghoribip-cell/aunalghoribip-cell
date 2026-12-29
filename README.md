@@ -1,60 +1,15 @@
-# Aunal Ghoribi Prasetyo
-
-**Artificial Intelligence Student | Aspiring AI Developer**
-
-Exploring Artificial Intelligence, Data Science, and building practical solutions through technology.
-
----
-
-### 💫 About Me
-
-- 🔭 Currently exploring Python projects and practical AI applications.
-- 🌱 Learning Machine Learning, Deep Learning, Data Science, and AI Development.
-- 👯 Open to collaborating on AI and Data Science projects.
-- 💬 Interested in Python, OOP, SQL, and Machine Learning.
-- ⚡ Turning ideas into projects, one step at a time.
-
-### 🌐 Connect With Me
+# 💫 About Me:
+HI, I'm Aunal Ghoribi Prasetyo 👋<br>Artificial Intelligence Student | Aspiring AI Developer<br><br>🔭 I'm currently working on Python-based projects, data analysis, and exploring practical AI applications.<br><br>👯 I'm looking to collaborate on beginner-friendly AI, Machine Learning, and Data Science projects.<br><br>🤝 I'm looking for help with AI development, software engineering, and building real-world projects.<br><br>🌱 I'm currently learning Python, SQL, Machine Learning, Deep Learning, and AI Application Development.<br><br>💬 Ask me about Python, Object-Oriented Programming (OOP), SQL, Data Analysis, and Machine Learning.<br><br>⚡ Fun fact: I believe the best way to learn technology is by turning ideas into real projects.
 
 
-\
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/aunalp._?hvrq=MTB0N3RjaHA1YjRmaw==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aunalghoribiprasetyo?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
 
+# 💻 Tech Stack:
+![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=aunalghoribip-cell&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=aunalghoribip-cell&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=aunalghoribip-cell&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### 🛠️ Tech Stack
-
-**Languages & Database**
-
-\
-
-
-**Data Science & Machine Learning**
-
-
-
-
-
-
-
-
-\
-
-
-**Tools**
-
-
-\
-
-
----
-
-### 📊 GitHub Analytics
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=aunalghoribip-cell&show_icons=true&theme=transparent&hide_border=true&title_color=8DEBB6&icon_color=8DEBB6](https://github-readme-stats.vercel.app/api?username=aunalghoribip-cell\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=8DEBB6\&icon_color=8DEBB6)" />   \<img width="49%" src="[https://streak-stats.demolab.com/?user=aunalghoribip-cell&theme=transparent&hide_border=true&ring=8DEBB6&fire=8DEBB6&currStreakLabel=8DEBB6](https://streak-stats.demolab.com/?user=aunalghoribip-cell\&theme=transparent\&hide_border=true\&ring=8DEBB6\&fire=8DEBB6\&currStreakLabel=8DEBB6)" /> \</p>
-
-\<p align="center">   \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aunalghoribip-cell&layout=compact&theme=transparent&hide_border=true&title_color=8DEBB6](https://github-readme-stats.vercel.app/api/top-langs/?username=aunalghoribip-cell\&layout=compact\&theme=transparent\&hide_border=true\&title_color=8DEBB6)" /> \</p>
-
----
-
-\<p align="center">
-&#x20; \<i>Building knowledge, creating impact, and growing through technology.\</i>
-\</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
